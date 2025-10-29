@@ -1,0 +1,23 @@
+{
+  "name": "asylum-neon",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@types/node": "^24.9.2",
+    "pngjs": "^7.0.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.1.7",
+    "vite-plugin-pwa": "^1.1.0"
+  },
+  "dependencies": {
+    "phaser": "^3.90.0",
+    "pixi.js": "^8.14.0",
+    "workbox-window": "^7.3.0"
+  }
+}

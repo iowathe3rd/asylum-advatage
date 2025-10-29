@@ -1,0 +1,177 @@
+:root {
+  color-scheme: dark;
+  font-family: "JetBrains Mono", "Fira Code", system-ui, sans-serif;
+  background: #020617;
+  color: #e0f2fe;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+#app {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.asylum-shell {
+  width: min(1200px, 100%);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+  padding: clamp(2rem, 3vw, 3rem);
+  border-radius: 28px;
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  background: rgba(2, 6, 23, 0.85);
+  box-shadow: 0 0 60px -25px rgba(56, 189, 248, 0.65);
+  backdrop-filter: blur(8px);
+}
+
+.asylum-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.asylum-intro h1 {
+  font-size: clamp(2.5rem, 3.5vw, 3.2rem);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: #bae6fd;
+}
+
+.asylum-intro p {
+  line-height: 1.6;
+  color: rgba(226, 232, 240, 0.85);
+}
+
+.asylum-pillars {
+  display: grid;
+  gap: 1rem;
+}
+
+.asylum-pillar {
+  padding: 1.2rem 1.5rem;
+  border-radius: 18px;
+  border: 1px solid rgba(14, 165, 233, 0.25);
+  background: rgba(15, 23, 42, 0.75);
+  box-shadow: inset 0 0 0 1px rgba(56, 189, 248, 0.05);
+  transition: transform 180ms ease, border-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.asylum-pillar:hover {
+  transform: translateY(-4px);
+  border-color: rgba(94, 234, 212, 0.35);
+  box-shadow: inset 0 0 0 1px rgba(94, 234, 212, 0.15);
+}
+
+.asylum-pillar h3 {
+  color: #67e8f9;
+  font-size: 0.95rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.asylum-pillar p {
+  margin-top: 0.5rem;
+  color: rgba(226, 232, 240, 0.75);
+  font-size: 0.95rem;
+}
+
+.viewport-wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.viewport-card {
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  background: radial-gradient(circle at 20% -10%, rgba(59, 130, 246, 0.35), transparent 65%),
+    rgba(2, 6, 23, 0.92);
+  box-shadow: 0 0 50px -35px rgba(59, 130, 246, 0.85);
+  padding: clamp(1.5rem, 3vw, 2rem);
+}
+
+.viewport-footer {
+  display: grid;
+  gap: 0.85rem;
+  border-radius: 18px;
+  border: 1px solid rgba(56, 189, 248, 0.2);
+  background: rgba(2, 6, 23, 0.85);
+  padding: clamp(1rem, 2vw, 1.5rem);
+}
+
+.viewport-footer label {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.viewport-footer span {
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(191, 219, 254, 0.75);
+}
+
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(30, 64, 175, 0.4);
+  outline: none;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #38bdf8;
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.65);
+  cursor: pointer;
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #38bdf8;
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.65);
+  cursor: pointer;
+}
+
+@media (max-width: 960px) {
+  .asylum-shell {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Pixel UI styles */
+.runtime-pill {
+  display: inline-block;
+  padding: 4px 12px;
+  margin-right: 8px;
+  background: rgba(30, 41, 59, 0.9);
+  border: 1px solid rgba(56, 189, 248, 0.4);
+  border-radius: 6px;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 11px;
+  color: #bae6fd;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
