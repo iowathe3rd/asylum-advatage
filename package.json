@@ -12,7 +12,7 @@
     "@types/node": "^24.9.2",
     "pngjs": "^7.0.0",
     "typescript": "~5.9.3",
-    "vite": "^7.1.7",
+    "vite": "^7.3.2",
     "vite-plugin-pwa": "^1.1.0"
   },
   "dependencies": {
